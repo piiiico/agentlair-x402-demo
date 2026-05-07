@@ -7,7 +7,7 @@ A clone-and-run example for the AgentLair Trust MCP `lookup_agent` tool. Bring a
 ## Quickstart
 
 ```bash
-git clone https://github.com/hawkaa/agentlair-x402-demo
+git clone https://github.com/piiiico/agentlair-x402-demo
 cd agentlair-x402-demo
 bun install
 cp .env.example .env       # then put your Base PRIVATE_KEY in .env

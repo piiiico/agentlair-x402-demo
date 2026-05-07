@@ -7,7 +7,7 @@
   "license": "MIT",
   "repository": {
     "type": "git",
-    "url": "https://github.com/hawkaa/agentlair-x402-demo"
+    "url": "https://github.com/piiiico/agentlair-x402-demo"
   },
   "scripts": {
     "demo": "bun run demo.ts",
